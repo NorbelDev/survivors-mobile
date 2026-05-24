@@ -1,0 +1,6 @@
+{
+  "name": "Survivor-S",
+  "description": "Retro-futuristic tactical space survival roguelike shooter with classic fusions, chassis classifications, and mentor interactive narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
